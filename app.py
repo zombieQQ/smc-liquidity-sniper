@@ -341,11 +341,11 @@ liquid pair on earth — *lost* money (PF 0.25).
     st.subheader("Act 3 — Deep history + data-source swap: falsified")
     comp = pd.DataFrame([
         {"Test": "Broker window (Exness, real spreads)", "Period": "2022–2026 · 8 pairs",
-         "Trades": 64, "PF": 2.25, "Outcome": "looks amazing"},
+         "Trades": "64", "PF": 2.25, "Outcome": "looks amazing"},
         {"Test": "Same rules, independent data (HistData)", "Period": "2022–2026 (same window)",
          "Trades": "—", "PF": 1.1, "Outcome": "star pair does not replicate (GBPUSD PF 1.13)"},
         {"Test": "Deep history (HistData)", "Period": "2010–2026 · 11 pairs",
-         "Trades": 325, "PF": 0.74, "Outcome": "−68%, DD −76% — falsified"},
+         "Trades": "325", "PF": 0.74, "Outcome": "−68%, DD −76% — falsified"},
     ])
     st.dataframe(comp, hide_index=True)
     st.markdown("""

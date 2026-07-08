@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "run_date": "2026-06",
+    "description": "The seductive intermediate result: same strategy (v2.1 + reclaim) on 8 FX pairs, Exness MT5 export with REAL per-bar spreads, ~4.1 years of history. Everything a validation checklist asks for... and it was still luck.",
+    "data_source": "Exness MT5 (native M15/H1/H4, real per-bar spread column)",
+    "period": "2022-02 to 2026-06",
+    "years": 4.1,
+    "pairs": 8,
+    "risk_per_trade_pct": 1.5
+  },
+  "headline": {
+    "trades": 64,
+    "profit_factor": 2.25,
+    "return_pct": 85,
+    "cagr_pct": 16,
+    "max_dd_pct": -11
+  },
+  "validation_that_passed": {
+    "walk_forward": {"train_pf": 2.35, "test_pf": 2.03, "split": "train <2025 / test >=2025"},
+    "per_year_pf": "every year 2022-2026 above 1.7",
+    "kz_ablation": {"kz_on_pf": 2.25, "kz_off_pf": 0.72, "note": "kill-zone on/off contrast was structural and real"}
+  },
+  "red_flags_visible_at_the_time": {
+    "concentration": {"top_symbol": "GBPUSD", "top_profit_share_pct": 58, "gbpusd_standalone_pf": 11, "basket_pf_without_gbpusd": 1.55},
+    "most_liquid_pair_negative": {"symbol": "EURUSD", "profit_factor": 0.25}
+  },
+  "cross_source_check_that_killed_it": {
+    "same_window_same_rules_on_histdata_pf": 1.1,
+    "gbpusd_on_histdata_pf": 1.13,
+    "note": "A real edge survives a data-source swap. This one did not: the star pair's outsized wins did not replicate on independent data covering the same period."
+  }
+}

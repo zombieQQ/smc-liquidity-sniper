@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "run_date": "2026-06",
+    "description": "First test bed: SMC Liquidity Sniper on Binance spot, 15m entry timeframe. Kill zones tested on/off (24h markets blunt the session logic). Costs modeled as round-trip bps (spread + taker fee) folded into the fill price.",
+    "data_source": "Binance spot klines (15m/1h/4h)",
+    "period": "2019 to 2026 (~7.5y)",
+    "universe": "BTC, ETH + 8 liquid alts (BNB, SOL, XRP, ADA, AVAX, DOGE, LINK, LTC)"
+  },
+  "headline": {
+    "basket_pf_range": [0.6, 0.8],
+    "basket_return_range_pct": [-76, -54],
+    "note": "Every variant tested landed in this band at the 10-coin basket level."
+  },
+  "outlier": {
+    "symbol": "ETHUSDT",
+    "profit_factor": 2.47,
+    "return_pct": 33,
+    "note": "1 winner out of 10 coins = survivorship bias, not edge. Worst performers: LTC PF 0.21, BNB PF 0.30."
+  },
+  "experiments": [
+    {"name": "TP1 from 15m structure, TP2 = prior-day high/low", "outcome": "helped ETH only -> overfitting to the outlier"},
+    {"name": "Multi-model entries (BPR + inverse FVG in addition to FVG)", "outcome": "failed: basket PF 0.69 -> 0.59; BPR was net poison. More entries on an edgeless setup = more losers"},
+    {"name": "Kaufman Efficiency Ratio regime filter (4H)", "outcome": "failed: cut 43% of trades, PF unchanged (0.65 -> 0.64); 4H ER barely varies across years so it cannot separate winning from losing regimes"}
+  ],
+  "conclusion": "No generalizable edge for this SMC chain on crypto spot. The residual profits concentrate in the 2021-2022 trend regime and one coin."
+}

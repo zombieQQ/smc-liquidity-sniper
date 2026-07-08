@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/secrets.toml
+_panel_cache/
+*.pkl
+data/

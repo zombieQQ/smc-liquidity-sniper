@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "run_date": "2026-06-23",
+    "description": "Full deep-history validation of SMC Liquidity Sniper v2.1 + reclaim on 11 FX majors/crosses, HistData M1-derived M15/H1/H4, London+NY kill zones ON, structure TP1, 4H-swing TP2, 0.5xATR SL buffer, 1.5% risk per trade.",
+    "data_source": "HistData.com M1 (resampled to M15/H1/H4, close-time aligned), synthetic fixed spreads per pair",
+    "period": "2010-01-03 to 2026-06-19",
+    "years": 16.5,
+    "pairs": 11,
+    "risk_per_trade_pct": 1.5
+  },
+  "headline": {
+    "trades": 325,
+    "win_rate_pct": 29,
+    "profit_factor": 0.74,
+    "total_R": -66.1,
+    "return_pct": -68.4,
+    "cagr_pct": -6.9,
+    "max_dd_pct": -76.1
+  },
+  "ex_top_contributor": {
+    "symbol": "AUDJPY",
+    "profit_factor": 0.67,
+    "total_R": -81.8,
+    "return_pct": -74.4
+  },
+  "per_symbol": [
+    {"symbol": "AUDJPY", "trades": 20, "win_rate_pct": 35, "total_R": 15.7, "profit_factor": 2.25, "avg_R": 0.785},
+    {"symbol": "AUDUSD", "trades": 24, "win_rate_pct": 21, "total_R": -16.7, "profit_factor": 0.28, "avg_R": -0.694},
+    {"symbol": "EURGBP", "trades": 40, "win_rate_pct": 18, "total_R": -26.4, "profit_factor": 0.34, "avg_R": -0.660},
+    {"symbol": "EURJPY", "trades": 22, "win_rate_pct": 32, "total_R": -10.8, "profit_factor": 0.33, "avg_R": -0.490},
+    {"symbol": "EURUSD", "trades": 33, "win_rate_pct": 33, "total_R": -15.3, "profit_factor": 0.34, "avg_R": -0.464},
+    {"symbol": "GBPJPY", "trades": 31, "win_rate_pct": 42, "total_R": 3.7, "profit_factor": 1.18, "avg_R": 0.118},
+    {"symbol": "GBPUSD", "trades": 38, "win_rate_pct": 24, "total_R": 3.9, "profit_factor": 1.13, "avg_R": 0.102},
+    {"symbol": "NZDUSD", "trades": 28, "win_rate_pct": 39, "total_R": 4.2, "profit_factor": 1.21, "avg_R": 0.150},
+    {"symbol": "USDCAD", "trades": 29, "win_rate_pct": 24, "total_R": -15.1, "profit_factor": 0.47, "avg_R": -0.520},
+    {"symbol": "USDCHF", "trades": 35, "win_rate_pct": 31, "total_R": -5.9, "profit_factor": 0.79, "avg_R": -0.168},
+    {"symbol": "USDJPY", "trades": 25, "win_rate_pct": 28, "total_R": -3.4, "profit_factor": 0.80, "avg_R": -0.136}
+  ],
+  "per_year": [
+    {"year": 2010, "trades": 22, "win_rate_pct": 9,  "total_R": -20.5, "profit_factor": 0.12},
+    {"year": 2011, "trades": 29, "win_rate_pct": 38, "total_R": 4.4,   "profit_factor": 1.20},
+    {"year": 2012, "trades": 18, "win_rate_pct": 22, "total_R": -2.6,  "profit_factor": 0.83},
+    {"year": 2013, "trades": 11, "win_rate_pct": 36, "total_R": 1.3,   "profit_factor": 1.18},
+    {"year": 2014, "trades": 10, "win_rate_pct": 30, "total_R": 1.3,   "profit_factor": 1.18},
+    {"year": 2015, "trades": 21, "win_rate_pct": 38, "total_R": -3.9,  "profit_factor": 0.72},
+    {"year": 2016, "trades": 26, "win_rate_pct": 19, "total_R": 0.8,   "profit_factor": 1.03},
+    {"year": 2017, "trades": 19, "win_rate_pct": 26, "total_R": -11.9, "profit_factor": 0.22},
+    {"year": 2018, "trades": 22, "win_rate_pct": 9,  "total_R": -21.1, "profit_factor": 0.04},
+    {"year": 2019, "trades": 7,  "win_rate_pct": 43, "total_R": -1.9,  "profit_factor": 0.61},
+    {"year": 2020, "trades": 16, "win_rate_pct": 25, "total_R": -10.5, "profit_factor": 0.22},
+    {"year": 2021, "trades": 20, "win_rate_pct": 30, "total_R": -11.6, "profit_factor": 0.30},
+    {"year": 2022, "trades": 41, "win_rate_pct": 34, "total_R": -6.9,  "profit_factor": 0.76},
+    {"year": 2023, "trades": 11, "win_rate_pct": 45, "total_R": 4.3,   "profit_factor": 1.60},
+    {"year": 2024, "trades": 28, "win_rate_pct": 32, "total_R": 11.4,  "profit_factor": 1.49},
+    {"year": 2025, "trades": 15, "win_rate_pct": 40, "total_R": 1.0,   "profit_factor": 1.11},
+    {"year": 2026, "trades": 9,  "win_rate_pct": 44, "total_R": 0.5,   "profit_factor": 1.08}
+  ],
+  "walk_forward": {
+    "train": {"period": "2010-2024", "trades": 301, "win_rate_pct": 28, "total_R": -67.7, "profit_factor": 0.72},
+    "test":  {"period": "2025-2026", "trades": 24,  "win_rate_pct": 42, "total_R": 1.6,   "profit_factor": 1.10}
+  },
+  "loso": [
+    {"excluded": "AUDJPY", "profit_factor": 0.67, "trades": 305},
+    {"excluded": "AUDUSD", "profit_factor": 0.79, "trades": 301},
+    {"excluded": "EURGBP", "profit_factor": 0.82, "trades": 285},
+    {"excluded": "EURJPY", "profit_factor": 0.77, "trades": 303},
+    {"excluded": "EURUSD", "profit_factor": 0.78, "trades": 292},
+    {"excluded": "GBPJPY", "profit_factor": 0.71, "trades": 294},
+    {"excluded": "GBPUSD", "profit_factor": 0.69, "trades": 287},
+    {"excluded": "NZDUSD", "profit_factor": 0.71, "trades": 297},
+    {"excluded": "USDCAD", "profit_factor": 0.78, "trades": 296},
+    {"excluded": "USDCHF", "profit_factor": 0.74, "trades": 290},
+    {"excluded": "USDJPY", "profit_factor": 0.74, "trades": 300}
+  ],
+  "risk_ladder": [
+    {"risk_pct": 1.0, "final_equity": 4802, "return_pct": -52.0, "max_dd_pct": -60.8},
+    {"risk_pct": 1.2, "final_equity": 3913, "return_pct": -60.9, "max_dd_pct": -69.3},
+    {"risk_pct": 1.5, "final_equity": 3163, "return_pct": -68.4, "max_dd_pct": -76.1},
+    {"risk_pct": 1.8, "final_equity": 2537, "return_pct": -74.6, "max_dd_pct": -81.5},
+    {"risk_pct": 2.0, "final_equity": 2020, "return_pct": -79.8, "max_dd_pct": -85.7}
+  ],
+  "sl_buffer_sweep": [
+    {"buffer_atr": 0.3, "trades": 327, "win_rate_pct": 28, "total_R": -79.3, "profit_factor": 0.72, "max_dd_pct": -82.3},
+    {"buffer_atr": 0.5, "trades": 325, "win_rate_pct": 29, "total_R": -66.1, "profit_factor": 0.74, "max_dd_pct": -76.1},
+    {"buffer_atr": 0.8, "trades": 325, "win_rate_pct": 30, "total_R": -77.5, "profit_factor": 0.69, "max_dd_pct": -74.1},
+    {"buffer_atr": 1.0, "trades": 325, "win_rate_pct": 32, "total_R": -70.6, "profit_factor": 0.71, "max_dd_pct": -71.8},
+    {"buffer_atr": 1.5, "trades": 324, "win_rate_pct": 33, "total_R": -63.3, "profit_factor": 0.73, "max_dd_pct": -73.1}
+  ]
+}
